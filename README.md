@@ -6,7 +6,7 @@ Aspiring AI engineer (BCA → MCA) focused on Artificial Intelligence, Machine L
 
 ---
 
-Portfolio Link - [file:///Users/sahildnyaneshwarkaware/Downloads/portfolio/portfolio-site.html#projects]
+Portfolio Link - [https://agent-6b11b86adfcd63--statuesque-marigold-596cf7.netlify.app/]
 
 ## Table of contents
 
